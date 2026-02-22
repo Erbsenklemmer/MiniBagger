@@ -1,4 +1,4 @@
-// This file contains the HTML data for the MiniBagger Project
+//This file contains the HTML data for the MiniBagger Project
 
 const char* htmlHomePage PROGMEM = R"HTMLHOMEPAGE(
 <!DOCTYPE html>
